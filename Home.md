@@ -8,4 +8,5 @@ Welcome to the iot-linti.github.io wiki!
 * [[LoraWan the things network|LoraWanTTN]]
 * [[Lora con RadioHead|LoraRadioHead]]
 
-## Wenu (monitoreo de dispositivos de climatización)
+## Wenu (monitoreo de dispositivos de climatización para ahorro de energía)
+* [[Proyecto|Wenu]]
