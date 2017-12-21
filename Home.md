@@ -12,3 +12,6 @@ Welcome to the iot-linti.github.io wiki!
 
 ## Wenu (monitoreo de dispositivos de climatización para ahorro de energía)
 * [[Proyecto|Wenu]]
+
+## Utilitarios
+* [Osciloscopio casero con Arduino](https://www.build-electronic-circuits.com/arduino-oscilloscope/)
