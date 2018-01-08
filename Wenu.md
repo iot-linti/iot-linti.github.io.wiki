@@ -1,1 +1,3 @@
-El objetivo principal del proyecto Wenu es visualizar y controlar en forma remota  sistemas de climatización que consumen energía, en algunos casos en situaciones innecesarias. El sistema permite prender o apagar los dispositivos por medio de sensores inteligentes y cuenta con una aplicación móvil para monitorear el estado de los sensores y disparar alertas a los interesados. 
+El objetivo principal del proyecto Wenu es visualizar y controlar en forma remota  sistemas de climatización que consumen energía, en algunos casos en situaciones innecesarias. El sistema permite prender o apagar los dispositivos por medio de sensores inteligentes y cuenta con una aplicación móvil para monitorear el estado de los sensores y disparar alertas a los interesados.
+
+[Código fuente](https://github.com/search?q=org%3Aiot-linti+wenu)
