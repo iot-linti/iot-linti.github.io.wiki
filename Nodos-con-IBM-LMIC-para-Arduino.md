@@ -107,6 +107,18 @@ En el reverso de la placa Feather 32u4 se puede encontrar un texto con las conex
 | 8       | NSS    |
 | 4       | Reset  |
 
+Al usar este esquema de conexiones la variable lmic_pins del sketch debe quedar de la siguiente forma:
+
+```c
+// Pin mapping
+const lmic_pinmap lmic_pins = {
+    .nss = 8,
+    .rxtx = LMIC_UNUSED_PIN,
+    .rst = 4,
+    .dio = {7, 6, LMIC_UNUSED_PIN},
+};
+```
+
 ### ESP8266
 
 En el caso de ESP8266 es necesario realizar todas las conexiones, los 3 pines de SPI (HSPI pines 12, 13 y 14), 2 pines para DIO0 y DIO1, y un pin para NSS. Reset puede quedar flotando sin problemas
@@ -124,3 +136,15 @@ En esta guía asumiremos que los ESP8266 se encuentran conectados al RFM95w de l
 | 14      | CLK    |
 | 15      | NSS    |
 | No con. | Reset  |
+
+Al usar este esquema de conexiones la variable lmic_pins del sketch debe quedar de la siguiente forma:
+
+```c
+// Pin mapping
+const lmic_pinmap lmic_pins = {
+    .nss = 15,
+    .rxtx = LMIC_UNUSED_PIN,
+    .rst = LMIC_UNUSED_PIN,
+    .dio = {4, 5, LMIC_UNUSED_PIN},
+};
+```
