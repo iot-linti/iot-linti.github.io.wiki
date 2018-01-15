@@ -25,6 +25,7 @@ Editar `~/Arduino/libraries/arduino-lmic/src/lmic/config.h` cambiando
 //#define CFG_us915 1
 ``
 por
+
 ```c
 //#define CFG_eu868 1
 #define CFG_us915 1
@@ -32,6 +33,7 @@ por
 ### Configurar Arduino LMIC para la norma Australiana (solo funciona en modo ABP aparentemente)
 
 Realizar la modificación anterior en `config.h` y luego editar `~/Arduino/libraries/arduino-lmic/src/lmic/lorabase.h` cambiando
+
 ```c
  // Default frequency plan for US 915MHz
 enum {  US915_125kHz_UPFBASE = 902300000,
@@ -46,6 +48,7 @@ enum { US915_FREQ_MIN = 902000000,
 ```
 
 por
+
 ```c
  // Default frequency plan for US 915MHz
 enum {  US915_125kHz_UPFBASE = 915200000,
@@ -58,6 +61,7 @@ enum {  US915_125kHz_UPFBASE = 915200000,
 enum { US915_FREQ_MIN = 915000000,
        US915_FREQ_MAX = 928000000 };
 ```
+
 Software
 --------
 
@@ -78,7 +82,8 @@ Si bien el IDE Arduino soporta el AtMega 32u4 presente en la placa Feather 32u4 
 
 Sí el IDE da error de permisos a la hora de programar la placa agregar el siguiente archivo para establecer los permisos del dispositivo, en "GROUP" poner algún grupo al que pertenezca el usuario actual.
 
-/etc/udev/rules.d/00-feather32u4.rules 
+/etc/udev/rules.d/00-feather32u4.rules
+
 ```
 SUBSYSTEM=="usb", ATTRS{idVendor}=="239a", ATTRS{idProduct}=="000c", GROUP="dialout", MODE:="0660"
 ```
