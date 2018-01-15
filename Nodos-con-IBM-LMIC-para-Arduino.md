@@ -23,7 +23,7 @@ Editar `~/Arduino/libraries/arduino-lmic/src/lmic/config.h` cambiando
 ```c
 #define CFG_eu868 1
 //#define CFG_us915 1
-``
+```
 por
 
 ```c
@@ -97,6 +97,15 @@ Conexión del módulo
 La mayoría de los contactos necesarios se encuentran ya conectados internamente en la placa, excepto DIO1 que será necesario para utilizar LMIC en modo LoraWan. Sin embargo DIO1 se encuentra expuesto en la placa con el nombre IO1, por lo que es posible soldar un cable que lo conecte con algún GPIO del MCU.
 
 En el resto de la guía asumiremos que DIO1 se encuentra soldado con el GPIO D6 del Feather 32u4.
+
+En el reverso de la placa Feather 32u4 se puede encontrar un texto con las conexiones, asumiendo un cable soldado entre DIO1 y D6 las conexiones serían (sin contar SPI):
+
+| Feather | RFM95w |
+|---------|--------|
+| 7       | DIO0   |
+| 6       | DIO1   |
+| 8       | NSS    |
+| 4       | Reset  |
 
 ### ESP8266
 
