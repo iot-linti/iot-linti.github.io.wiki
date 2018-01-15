@@ -89,3 +89,29 @@ Sí el IDE da error de permisos a la hora de programar la placa agregar el sigui
 SUBSYSTEM=="usb", ATTRS{idVendor}=="239a", ATTRS{idProduct}=="000c", GROUP="dialout", MODE:="0660"
 ```
 
+Conexión del módulo
+-------------------
+
+### Feather 32u4 Lora
+
+La mayoría de los contactos necesarios se encuentran ya conectados internamente en la placa, excepto DIO1 que será necesario para utilizar LMIC en modo LoraWan. Sin embargo DIO1 se encuentra expuesto en la placa con el nombre IO1, por lo que es posible soldar un cable que lo conecte con algún GPIO del MCU.
+
+En el resto de la guía asumiremos que DIO1 se encuentra soldado con el GPIO D6 del Feather 32u4.
+
+### ESP8266
+
+En el caso de ESP8266 es necesario realizar todas las conexiones, los 3 pines de SPI (HSPI pines 12, 13 y 14), 2 pines para DIO0 y DIO1, y un pin para NSS. Reset puede quedar flotando sin problemas
+
+Es importante no usar pines con pull-ups/pull-downs para DIO0 y DIO1 ya que esto parece afectar el funcionamiento. Por lo que no es recomendable usar los pines 0, 2 y 15 para DIO0 y DIO1.
+
+En esta guía asumiremos que los ESP8266 se encuentran conectados al RFM95w de la siguiente forma:
+
+| ESP8266 | RFM95w |
+|---------|--------|
+| 4       | DIO0   |
+| 5       | DIO1   |
+| 12      | MISO   |
+| 13      | MOSI   |
+| 14      | CLK    |
+| 15      | NSS    |
+| No con. | Reset  |
