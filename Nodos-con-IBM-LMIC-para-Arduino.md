@@ -29,7 +29,8 @@ por
 ```c
 //#define CFG_eu868 1
 #define CFG_us915 1
-``
+```
+
 ### Configurar Arduino LMIC para la norma Australiana (solo funciona en modo ABP aparentemente)
 
 Realizar la modificación anterior en `config.h` y luego editar `~/Arduino/libraries/arduino-lmic/src/lmic/lorabase.h` cambiando
