@@ -5,6 +5,11 @@ IBM LMIC fue originalmente desarrollado para MCUs STM32. Por lo que las versione
 
 El port más estable y que usamos en todas las pruebas exitosas es https://github.com/matthijskooijman/arduino-lmic.git. Esa version es la que se encuentra disponible a través del library manager de Arduino.
 
+Hardware utilizado en las pruebas:
+- ESP12E/ESP12S con módulos RFM95w
+- NodeMCU con [módulo RFM95w + breakout con levelshifter de Adafruit](https://www.adafruit.com/product/3072)
+- [Feather32u4 RFM95w LoRa Radio](https://www.adafruit.com/product/3078)
+
 Configuraciones
 ---------------
 
@@ -53,3 +58,28 @@ enum {  US915_125kHz_UPFBASE = 915200000,
 enum { US915_FREQ_MIN = 915000000,
        US915_FREQ_MAX = 928000000 };
 ```
+Software
+--------
+
+En general es recomendable descargar la última versión de Arduino desde el sitio oficial para evitar las versiones viejas que se encuentran en los repositorios de algunas distribuciones de GNU/Linux.
+
+Buscar LMIC con el Library Manager e instalarlo (de forma alternativa [clonar desde github](https://github.com/matthijskooijman/arduino-lmic.git)).
+
+En las preferencias del IDE Arduino, agregar la URL de la placa a utilizar en "Gestor de URLs de Tarjetas Adicionales". Por ejemplo para soportar tanto placas basadas en ESP8266 como el Feather 32u4 agregar:
+```
+http://arduino.esp8266.com/stable/package_esp8266com_index.json
+https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+```
+Instalar el soporte para las placas en el Board Manager.
+
+### Sobre el Feather32u4
+
+Si bien el IDE Arduino soporta el AtMega 32u4 presente en la placa Feather 32u4 (es el mismo MCU que usa el Arduino Leonardo), es recomendable instalar el soporte para la placa oficial de Adafruit y utilizar la definición específica para esta flaca. De otra manera pueden haber problemas al programar la placa o utilizar la interfaz serial (serial por USB) de la misma.
+
+Sí el IDE da error de permisos a la hora de programar la placa agregar el siguiente archivo para establecer los permisos del dispositivo, en "GROUP" poner algún grupo al que pertenezca el usuario actual.
+
+/etc/udev/rules.d/00-feather32u4.rules 
+```
+SUBSYSTEM=="usb", ATTRS{idVendor}=="239a", ATTRS{idProduct}=="000c", GROUP="dialout", MODE:="0660"
+```
+
