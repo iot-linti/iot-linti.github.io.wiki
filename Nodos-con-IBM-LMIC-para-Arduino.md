@@ -31,7 +31,7 @@ por
 #define CFG_us915 1
 ```
 
-### Configurar Arduino LMIC para la norma Australiana (solo funciona en modo ABP aparentemente)
+### Configurar Arduino LMIC para la norma Australiana ([solo funciona en modo ABP aparentemente](http://wiki.dragino.com/index.php?title=Connect_to_TTN))
 
 Realizar la modificación anterior en `config.h` y luego editar `~/Arduino/libraries/arduino-lmic/src/lmic/lorabase.h` cambiando
 
@@ -62,6 +62,8 @@ enum {  US915_125kHz_UPFBASE = 915200000,
 enum { US915_FREQ_MIN = 915000000,
        US915_FREQ_MAX = 928000000 };
 ```
+
+Fuente: https://github.com/tpet93/lmic-Arduino-Australia/commit/2bc8584850e4ca39723d2288ac8448ff5e7fc7d5
 
 Software
 --------
