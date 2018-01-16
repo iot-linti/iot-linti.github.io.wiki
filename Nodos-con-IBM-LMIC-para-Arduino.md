@@ -150,3 +150,24 @@ const lmic_pinmap lmic_pins = {
     .dio = {4, 5, LMIC_UNUSED_PIN},
 };
 ```
+
+Mensajes de Debug
+-----------------
+
+En el archivo `~/Arduino/libraries/arduino-lmic/src/lmicconfig.h` es posible configurar el nivel de debug, por defecto es 0, pero puede valer 1 o 2.
+
+```c
+#define LMIC_DEBUG_LEVEL 2
+```
+
+Por el momento esto **parece no funcionar en el Feather 32u4**, posiblemente porque el puerto serie por defecto en Arduino para este MCU es un puerto USB nativo y requiere otras consideraciones.
+
+Serial.print
+------------
+
+En el caso del Feather 32u4, para poder utilizar `Serial.print*` es necesario poner luego de `Serial.begin(...)`:
+
+```c
+while (!Serial); // Esto demora la ejecución del programa hasta que se conecte una terminal a este
+                 // puerto serie. No usar en producción!!!!!!
+```
