@@ -171,3 +171,33 @@ En el caso del Feather 32u4, para poder utilizar `Serial.print*` es necesario po
 while (!Serial); // Esto demora la ejecución del programa hasta que se conecte una terminal a este
                  // puerto serie. No usar en producción!!!!!!
 ```
+
+Configuración de pruebas
+------------------------
+
+A fin de ser consistente en las pruebas y que los equipos envíen datos a todos los gateways disponibles se recomienda el siguiente procedimiento:
+
+- Registrar el dispositivo en [TheThingsNetwork](https://console.thethingsnetwork.org), TTN proveerá identificadores y claves para el dispositivo.
+- Utilizar estos mismos datos en el dashboard de [OrbiWAN](https://www.orbiwise.com/solutions/orbiwan).
+- Configurar estos datos en los dispositivos (tener en cuenta el endiannes al copiar los arreglos al ejemplo de LMIC).
+
+Observaciones:
+
+- Hasta el momento no se pudo hacer funcionar OTAA, solo funciona ABP.
+- Hasta el momento no se pudo hacer funcionar el downlink (tanto en TTN como con OrbiWAN).
+
+### Modificaciones al ejemplo de ABP
+
+Modificar los pines dependiendo del dispositivo como se indica más arriba, cambiar las claves e identificador del dipositivo y cambiar:
+
+```c
+LMIC_selectSubBand(1);
+```
+
+por:
+
+```c
+LMIC_selectSubBand(0);
+```
+
+en la función `setup()` del ejemplo.
