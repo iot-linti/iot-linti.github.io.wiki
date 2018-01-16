@@ -2,18 +2,23 @@ Seguimos esta guía: [Getting started with the RAK 831 Lora Gateway and RPi3](ht
 * No configuramos la conexión a wifi porque usamos la Raspberry con cable ethernet 
 * No usamos la opción de configuración remota, es decir, no nos involucramos con [el repo Github de TTN](https://github.com/ttn-zh/gateway-remote-config)
 
-Para conectarse con la Raspberry Pi: `ssh pi@linti-gateway.local` (contraseña: `raspberry`)
+Para conectarse con la Raspberry Pi: `ssh pi@linti-gateway.local`.
 
 Archivos de configuración (se pueden editar con `sudo nano`):
 ```
 /opt/ttn-gateway/bin/global_conf.json
 /opt/ttn-gateway/bin/local_conf.json
-/opt/ttn-gateway/gateway-remote-config/B827EBFFFEF0585D.json
+/opt/ttn-gateway/gateway-remote-config/<EUI>.json
 ```
+
+dónde `<EUI>` es el EUI del gateway que se genera a partir de la MAC de una de las interfaces de red de la RaspberryPi. `local_conf.json` es un enlace simbólico que se genera automáticamente y apunta a `<EUI>.json` (esta es una forma simple de conocer el EUI).
 
 Comandos útiles:
 * Ver mensajes del gateway (cuando está online): `sudo tail -f /var/log/syslog`
 * Reiniciar, parar o iniciar el servicio del gateway: `sudo service ttn-gateway [restart|stop|start]`
+
+Hardware:
+* Adaptador sencillo para conectar el gateway RAK831 con una RaspberryPi: https://github.com/iot-linti/hardware/tree/master/rak831-shield
 
 Banda y subbanda
 ----------------
