@@ -179,7 +179,7 @@ A fin de ser consistente en las pruebas y que los equipos envíen datos a todos 
 
 - Registrar el dispositivo en [TheThingsNetwork](https://console.thethingsnetwork.org), TTN proveerá identificadores y claves para el dispositivo.
 - Utilizar estos mismos datos en el dashboard de [OrbiWAN](https://www.orbiwise.com/solutions/orbiwan).
-- Configurar estos datos en los dispositivos (tener en cuenta el endiannes al copiar los arreglos al ejemplo de LMIC).
+- Configurar estos datos en los dispositivos. Tener en cuenta el endiannes al copiar los arreglos al ejemplo de LMIC, para el ejemplo de ABP copiar con MSB, para OTAA en ¿LSB?
 
 Observaciones:
 
