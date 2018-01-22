@@ -205,3 +205,7 @@ LMIC_selectSubBand(0);
 ```
 
 en la función `setup()` del ejemplo.
+
+## Pruebas con OTAA
+
+Ver [Arduino-LMIC---Puebas-con-OTAA](Arduino-LMIC---Puebas-con-OTAA).
