@@ -79,6 +79,7 @@ Conclusiones:
 - El GW puede cambiar la subbanda de los devices de acuerdo al frequency plan (al menos en OTAA), pero esto no siempre sucede? o a veces el GW le manda que siga en la subbanda 0?.
 
 Pruebas futuras:
+- Probar lo mismo con Feathers 32u4, en una prueba breve nunca terminan el JOIN si bien TTN recibe datos.
 - Ver si cuando no cambia de subbanda es porque se pierde algún dato, o es porque el GW indica que siga en la 0.
 - Ver si en ABP se efectúan estos cambios de subbanda.
 - Probar no limitar los canales de comunicación en el sketch para OTAA (dado que se recibe el MCOMMAND 0x03 configurando nuevos canales debería ser lo mismo ponerlo o no).
