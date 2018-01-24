@@ -64,3 +64,24 @@ index bd53eb9..2eb9f6a 100644
 ```
 
 Esto parece funcionar en el esp8266 teniendo mejores tiempos de JOIN pero no se observan diferencias en el feather 32u4.
+
+Estado al 24/01/2019
+--------------------
+
+Los ESP8266 hacen JOIN por OTAA y transmiten paquetes sin las modificaciones anteriores, el JOIN ser realiza en pocos segundos (5-10seg aprox). Los paquetes se transmiten sin pérdida, excepto que el nodo reciba el MCOMMAND 0x03 indicándole que se cambie de subbanda, en ese caso se pasa a la subbanda 1 y canal 65 para uplink a 500kHz. Esto coincide con el frequency plan de TTN para Australia.
+
+Modificando tamaño de frames a 65bytes por el posible problema de AES y limitando los canales disponibles al hacer JOIN, no hace diferencia en el tiempo de JOIN ni fiabilidad de la transmisión.
+
+Conclusiones:
+- Sería posible transmitir a ambos GW por ABP. Pero no por OTAA, no solo porque usan distintas subbandas, sino porque después de hacer JOIN con un GW, el nodo sólo enviaría a ese GW.
+- Al menos con los ESP8266 el posible bug de AES parece no afectar.
+- Al menos con los ESP8266 limitar la cantidad de canales al hacer JOIN parece no afectar.
+- El GW puede cambiar la subbanda de los devices de acuerdo al frequency plan (al menos en OTAA), pero esto no siempre sucede? o a veces el GW le manda que siga en la subbanda 0?.
+
+Pruebas futuras:
+- Ver si cuando no cambia de subbanda es porque se pierde algún dato, o es porque el GW indica que siga en la 0.
+- Ver si en ABP se efectúan estos cambios de subbanda.
+- Probar no limitar los canales de comunicación en el sketch para OTAA (dado que se recibe el MCOMMAND 0x03 configurando nuevos canales debería ser lo mismo ponerlo o no).
+
+Consideraciones:
+- Quizá convenga en las pruebas usar hasta 4 dispositivos: uno para cada gateway y por cada método de compartición de claves.
