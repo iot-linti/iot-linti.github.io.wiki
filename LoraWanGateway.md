@@ -2,7 +2,7 @@ Seguimos esta guía: [Getting started with the RAK 831 Lora Gateway and RPi3](ht
 * No configuramos la conexión a wifi porque usamos la Raspberry con cable ethernet 
 * No usamos la opción de configuración remota, es decir, no nos involucramos con [el repo Github de TTN](https://github.com/ttn-zh/gateway-remote-config)
 
-Para conectarse con la Raspberry Pi: `ssh pi@linti-gateway.local`.
+Para conectarse con la Raspberry Pi: `ssh pi@loragw01.local`.
 
 Archivos de configuración (se pueden editar con `sudo nano`):
 ```
