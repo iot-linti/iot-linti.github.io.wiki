@@ -3,7 +3,7 @@ Versiones
 
 IBM LMIC fue originalmente desarrollado para MCUs STM32. Por lo que las versiones para Arduino son ports no oficiales de esta biblioteca.
 
-El port que usamos actualmente es [un fork](https://github.com/iot-linti/arduino-lmic) basado en https://github.com/mcci-catena/arduino-lmic. Nuestro fork contiene [las siguientes modificaciones](https://github.com/iot-linti/arduino-lmic/commit/87d8a87fef726fede3d5638cd4e0f6f798f16041):
+El port que usamos actualmente es [**este fork propio**](https://github.com/iot-linti/arduino-lmic) basado en [arduino-lmic de MCCI](https://github.com/mcci-catena/arduino-lmic). Nuestro fork contiene [las siguientes modificaciones](https://github.com/iot-linti/arduino-lmic/commit/87d8a87fef726fede3d5638cd4e0f6f798f16041):
 - Definimos la configuración australiana
 - Usamos el modo debug sólo si se compila en un ESP8266
 - Hacemos que los nodos ignoren comandos de parte del gateway que los hagan cambiar de subbanda (el código de los gateways TTN tiene la tendencia a enviar comandos a los nodos para que utilicen la subbanda 2)
