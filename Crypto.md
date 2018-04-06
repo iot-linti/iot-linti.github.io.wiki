@@ -22,10 +22,11 @@ También comenta la posibilidad de resolver los problemas de renovaciones de cer
 
 Sobre client side certificates y validación usando certificados de CA igrr/esp8266#1937
 
-Otras alternativas con axTLS para ESP8266
+Otras alternativas con TLS para ESP8266
 -----------------------------------------
 
-* https://github.com/slaff/Sming
+* axTLS sin Arduino: https://github.com/slaff/Sming
+* LUA: https://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp8266/
 
 Otras alternativas para esp8266
 -------------------------------
