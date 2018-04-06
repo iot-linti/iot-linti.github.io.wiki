@@ -8,3 +8,14 @@ Hardware:
 DNS Like payloads on HTTPS
 --------------------------
 
+
+Estado del soporte TLS en ESP8266-Arduino
+-----------------------------------------
+
+Para TLS utiliza axTLS. axTLS soporta verificación de fingerprints y el almacenamiento de root certificates.
+
+@igrr sugiere como posibilidad implementar un mecanismo para almacenar certificados de forma que no ocupen demasiada memoria (igrr/axtls-esp8266#44).
+
+También comenta la posibilidad de resolver los problemas de renovaciones de certificados al verificar fingerprints usando SPKI (igrr/axtls-esp8266#31).
+
+> With this in mind, for each root certificate we need about (RSAkeySize/8 + 30) bytes of storage. SHA-1 hashes of authorityKeyIdentifiers can be stored in a heap structure in program memory (PROGMEM), making RAM overhead essentially zero. Limiting the number of root certificates in the store to ~20 most common ones we can keep the program memory cost small, and provide good out of the box experience for users at the same time.
