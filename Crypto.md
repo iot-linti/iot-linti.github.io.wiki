@@ -21,3 +21,22 @@ También comenta la posibilidad de resolver los problemas de renovaciones de cer
 > With this in mind, for each root certificate we need about (RSAkeySize/8 + 30) bytes of storage. SHA-1 hashes of authorityKeyIdentifiers can be stored in a heap structure in program memory (PROGMEM), making RAM overhead essentially zero. Limiting the number of root certificates in the store to ~20 most common ones we can keep the program memory cost small, and provide good out of the box experience for users at the same time.
 
 Sobre client side certificates y validación usando certificados de CA igrr/esp8266#1937
+
+Otras alternativas con axTLS para ESP8266
+-----------------------------------------
+
+* https://github.com/slaff/Sming
+
+Otras alternativas para esp8266
+-------------------------------
+
+Hay ports de mbedTLS para el SDK de ESP8266 (NON OS y RTOS)
+
+* https://github.com/dunkelstern/mbedtls-esp8266
+* https://github.com/espressif/esp8266-nonos-sample-code/tree/master/04Protocal/mbedtls
+* https://sp-axio.github.io/2017/11/28/How-to-use-mbedtls-with-ESP8266.html
+
+Otras alternativas
+------------------
+
+Usar 
