@@ -19,3 +19,5 @@ Para TLS utiliza axTLS. axTLS soporta verificación de fingerprints y el almacen
 También comenta la posibilidad de resolver los problemas de renovaciones de certificados al verificar fingerprints usando SPKI (igrr/axtls-esp8266#31).
 
 > With this in mind, for each root certificate we need about (RSAkeySize/8 + 30) bytes of storage. SHA-1 hashes of authorityKeyIdentifiers can be stored in a heap structure in program memory (PROGMEM), making RAM overhead essentially zero. Limiting the number of root certificates in the store to ~20 most common ones we can keep the program memory cost small, and provide good out of the box experience for users at the same time.
+
+Sobre client side certificates y validación usando certificados de CA igrr/esp8266#1937
