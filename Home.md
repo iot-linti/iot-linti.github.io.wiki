@@ -19,3 +19,12 @@ Welcome to the iot-linti.github.io wiki!
 
 ## Pruebas
 * [[Crypto]]
+
+## Antenas
+* https://en.wikipedia.org/wiki/Antenna_(radio)
+* https://en.wikipedia.org/wiki/Balanced_line
+* https://en.wikipedia.org/wiki/Balun
+* https://nathan.chantrell.net/old-stuff/radio/radio-scanning/how-to-make-a-simple-dipole-antenna/
+* https://www.physicsforums.com/threads/antenna-dipole-balun-what-is-it-for.890675/
+* https://ham.stackexchange.com/questions/538/using-a-balun-with-a-resonant-dipole
+* https://www.minicircuits.com/app/AN20-001.pdf
