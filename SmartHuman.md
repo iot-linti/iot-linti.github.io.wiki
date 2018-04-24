@@ -10,8 +10,8 @@ Comandos para el RN2903
 
 Para entrar al modo manual en el firmware por defecto:
 
-# Enviar `m\r\n`.
-# Si hay mucha demora vuelve al modo automático, para volver al modo manual (manteniendo los settings aparentemente) volver a enviar `m\r\n`.
+1. Enviar `m\r\n`.
+1. Si hay mucha demora vuelve al modo automático, para volver al modo manual (manteniendo los settings aparentemente) volver a enviar `m\r\n`.
 
 Ejemplo de join OTAA enviando primero un mensaje sin confirmación y luego uno con confirmación. Los mensajes se codifican en hexadecimal y en este caso ambos se envían por el port 1.
 
