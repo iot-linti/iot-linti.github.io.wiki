@@ -10,6 +10,7 @@ Welcome to the iot-linti.github.io wiki!
 * [[Lora con RadioHead|LoraRadioHead]]
 * [[Wisnode (RAK811-N)|Wisnode-RAK811-N]]
 * [[NodeMCU + RFM95W|NodeMCU---RFM95W]]
+* [[SmartHuman (RN2903 + PIC18F26J50)|SmartHuman]]
 
 ## Wenu (monitoreo de dispositivos de climatización para ahorro de energía)
 * [[Proyecto|Wenu]]
