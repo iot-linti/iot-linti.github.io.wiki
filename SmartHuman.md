@@ -29,3 +29,26 @@ mac join otaa
 mac tx uncnf 1 acacac
 mac tx cnf 1 acacac
 ```
+
+Programación del PIC18F26J50
+----------------------------
+
+Pruebas:
+
+```
+MPLAB X 4.15 en Linux
+XC8 v1.34
+
+Compilación: Ok (pero versiones más nuevas de XC8 no soportan el MCU)
+Upload con ChipKit3: Falla
+Upload con ICD3: Falla
+```
+
+```
+MPLAB v8.92 en Windows 7 SP1
+XC ?
+
+Compilación: No puedo ni importar el proyecto
+Upload con ChipKit3: Falla
+Upload con ICD3: Ok
+```
