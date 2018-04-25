@@ -4,6 +4,7 @@ Además integra los sensores CCS811 y ENS210.
 
 Es posible programar el dispositivo para que funcione de forma autónoma o (dependiendo del firmware cargado) usar un modo "manual" para enviar comandos directamente al RN2903.
 
+Por el momento fallan los mensajes con confirmación contra TheThingsNetwork, si bien llegan al servidor, el ACK no es recibido por el SmartHuman.
 
 Comandos para el RN2903
 -----------------------
