@@ -10,7 +10,8 @@
     * Geolocation solution adds GPS-free tracking capability to LoRaWAN™ networks.
 * http://orbit.dtu.dk/files/130478296/paper_final_2.pdf
     * GPS-free Geolocation using LoRa in Low-Power WANs
-        * "Various studies about LoRa technology for geolocation have been carried out in recent years, in which Sagemcom obtained good accuracy results (up to 4 meters). However, 42 gateways were used in a hexagonal layout to improve the results and the signal from the end-node was received by at least 10 gateways, when the data rate was at the highest." (hace referencia a presentación de Sagemcom)
+        * "The two designed algorithms demonstrated that it can be feasible to locate a device in a static spot with an accuracy of around 100 meters. However, for a real-time tracking application it can only be seen as a first approach, and not as a usable one."
+        * "[...] Sagemcom obtained good accuracy results (up to 4 meters). However, 42 gateways were used in a hexagonal layout to improve the results and the signal from the end-node was received by at least 10 gateways, when the data rate was at the highest." (hace referencia a presentación de Sagemcom)
 
 
 GPS timing
