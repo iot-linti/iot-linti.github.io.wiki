@@ -12,6 +12,10 @@
     * GPS-free Geolocation using LoRa in Low-Power WANs
         * "The two designed algorithms demonstrated that it can be feasible to locate a device in a static spot with an accuracy of around 100 meters. However, for a real-time tracking application it can only be seen as a first approach, and not as a usable one."
         * "[...] Sagemcom obtained good accuracy results (up to 4 meters). However, 42 gateways were used in a hexagonal layout to improve the results and the signal from the end-node was received by at least 10 gateways, when the data rate was at the highest." (hace referencia a presentación linkeada anteriormente de Sagemcom)
+* https://www.link-labs.com/blog/lora-localization
+    * Artículo del 30/06/2016
+    * "accurate localization using LoRa (or any low power, narrowband, RF technology- Sigfox, etc.) is extremely difficult or impossible to successfully develop into a usable approach."
+    * A standard LoRa signal has 125 kHz of bandwidth. `c / 125 kHz = 2398 m`. So….If a LoRa base station receives a signal, which has a direct path component and several multipath signals, it will be IMPOSSIBLE to determine the difference unless those paths are greater than 2.4km in difference."
 
 
 GPS timing
