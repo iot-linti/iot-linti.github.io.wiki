@@ -8,6 +8,7 @@ Welcome to the iot-linti.github.io wiki!
 * [[LoraWan configuración del gateway|LoraWanGateway]]
 * [[LoraWan single channel gateway|LoraWanSingleChannelGateway]]
 * [[LoraWan the things network|LoraWanTTN]]
+* [[Servidores LoRa para hostear localmente]]
 * [[Lora con RadioHead|LoraRadioHead]]
 * [[Wisnode (RAK811-N)|Wisnode-RAK811-N]]
 * [[NodeMCU + RFM95W|NodeMCU---RFM95W]]
